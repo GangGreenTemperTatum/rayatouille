@@ -15,6 +15,9 @@
     "prIgnoreNotification"
   ],
   "rebaseWhen": "conflicted",
+  "postUpdateOptions": [
+    "gomodTidy"
+  ],
   "commitBodyTable": true,
   "pre-commit": {
     "enabled": true
@@ -37,7 +40,9 @@
         "minor",
         "patch",
         "digest",
-        "pin"
+        "pin",
+        "pinDigest",
+        "lockFileMaintenance"
       ],
       "automerge": true,
       "automergeType": "pr"
